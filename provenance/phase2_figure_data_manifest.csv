@@ -1,0 +1,25 @@
+figure,style,panel,source,result_ids,method,n
+Figure02,A,A,data/Figure02_A.csv,P2_ce90c0600d34;P2_7616659d78db;P2_f20a6e61cd5e;P2_a8e118cd775f;P2_5f428c24b188;P2_7dc8f8eb5a58,partial/Spearman correlation,384
+Figure02,A,B,data/Figure02_B.csv,P2_197540fc8d1e;P2_42b8e1ce73c0;P2_020b33164274;P2_6f6576f6f4dc;P2_7e273597903f;P2_e0e9e6d28acf;P2_f486d9ed29c1;P2_fc3fba4d88c7;P2_b88e50c2c41f,partial/Spearman correlation,384
+Figure02,A,C,data/Figure02_C.csv,P2_a3d408da0a53;P2_457546d51c79;P2_0d21f18cb398;P2_3bd4f5e30160;P2_c1960d1ec82c;P2_e314d006b6be;P2_3a0f979f46d9;P2_f8410a9e829e;P2_1db0409b4d93;P2_f56bd421b0bc;P2_ea6cc52a5920;P2_8485d76fdc7a;P2_1e44fb30a9ee;P2_370a5c2587b4,partial/Spearman correlation,22;25;214
+Figure02,A,D,data/Figure02_D.csv,P2_197540fc8d1e;P2_020b33164274;P2_e0e9e6d28acf;P2_b88e50c2c41f;P2_1e01d2aa47aa;P2_d9f5227f73a4;P2_26f7b6aff8e1;P2_ff14b76cb253;P2_b8db0bb66d87;P2_57cf64a8b718,partial/Spearman correlation,22;25;191;384
+Figure02,A,E,data/Figure02_E.csv,P2_7b630d8964b4;P2_d3d4fb8a4e2a;P2_9075099dca94;P2_2387bb2c86ea;P2_e581f094cef6;P2_9746637ab9e0;P2_90e9a253223c;P2_636b898baa6e;P2_e33617a1e6e6;P2_f3af575c0776;P2_c86a9b17216e;P2_2bc3766119b7,continuous-SQLE pre-ranked GSEA;MSigDB2025.1.Hs,25;214;441
+Figure02,B,A,data/Figure02_A.csv,P2_ce90c0600d34;P2_7616659d78db;P2_f20a6e61cd5e;P2_a8e118cd775f;P2_5f428c24b188;P2_7dc8f8eb5a58,partial/Spearman correlation,384
+Figure02,B,B,data/Figure02_B.csv,P2_197540fc8d1e;P2_42b8e1ce73c0;P2_020b33164274;P2_6f6576f6f4dc;P2_7e273597903f;P2_e0e9e6d28acf;P2_f486d9ed29c1;P2_fc3fba4d88c7;P2_b88e50c2c41f,partial/Spearman correlation,384
+Figure02,B,C,data/Figure02_C.csv,P2_a3d408da0a53;P2_457546d51c79;P2_0d21f18cb398;P2_3bd4f5e30160;P2_c1960d1ec82c;P2_e314d006b6be;P2_3a0f979f46d9;P2_f8410a9e829e;P2_1db0409b4d93;P2_f56bd421b0bc;P2_ea6cc52a5920;P2_8485d76fdc7a;P2_1e44fb30a9ee;P2_370a5c2587b4,partial/Spearman correlation,22;25;214
+Figure02,B,D,data/Figure02_D.csv,P2_197540fc8d1e;P2_020b33164274;P2_e0e9e6d28acf;P2_b88e50c2c41f;P2_1e01d2aa47aa;P2_d9f5227f73a4;P2_26f7b6aff8e1;P2_ff14b76cb253;P2_b8db0bb66d87;P2_57cf64a8b718,partial/Spearman correlation,22;25;191;384
+Figure02,B,E,data/Figure02_E.csv,P2_7b630d8964b4;P2_d3d4fb8a4e2a;P2_9075099dca94;P2_2387bb2c86ea;P2_e581f094cef6;P2_9746637ab9e0;P2_90e9a253223c;P2_636b898baa6e;P2_e33617a1e6e6;P2_f3af575c0776;P2_c86a9b17216e;P2_2bc3766119b7,continuous-SQLE pre-ranked GSEA;MSigDB2025.1.Hs,25;214;441
+Figure03,A,A,data/GSE72056_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,frozen real UMAP coordinates;published annotation,4645
+Figure03,A,B,data/GSE72056_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,same coordinates;observed SQLE native normalized scale,4645
+Figure03,A,C,data/GSE115978_New_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,frozen real UMAP coordinates;published annotation,2987
+Figure03,A,D,data/GSE115978_New_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,same coordinates;observed SQLE native normalized scale,2987
+Figure03,A,E,data/Figure03_E.csv,DESCRIPTIVE_DOT_MEANS_NO_TEST,all cells by annotated type;area=detection percentage;color=native mean,4645;2987
+Figure03,A,F,data/Figure03_F_panel_data.csv,P2_79b802c140d0;P2_d66335a4374b,paired Wilcoxon;>=10 cells each compartment;2000-unit bootstrap;BH over18 tests,10;8
+Figure03,A,G,data/Figure03_G_panel_data.csv,P2_e97e603a4886;P2_6ae5e82cd461,paired Wilcoxon;>=10 cells each compartment;2000-unit bootstrap;BH over18 tests,10;8
+Figure03,B,A,data/GSE72056_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,frozen real UMAP coordinates;published annotation,4645
+Figure03,B,B,data/GSE72056_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,same coordinates;observed SQLE native normalized scale,4645
+Figure03,B,C,data/GSE115978_New_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,frozen real UMAP coordinates;published annotation,2987
+Figure03,B,D,data/GSE115978_New_plot_cells.csv,DESCRIPTIVE_COORDINATES_NO_TEST,same coordinates;observed SQLE native normalized scale,2987
+Figure03,B,E,data/Figure03_E.csv,DESCRIPTIVE_DOT_MEANS_NO_TEST,all cells by annotated type;area=detection percentage;color=native mean,4645;2987
+Figure03,B,F,data/Figure03_F_panel_data.csv,P2_79b802c140d0;P2_d66335a4374b,paired Wilcoxon;>=10 cells each compartment;2000-unit bootstrap;BH over18 tests,10;8
+Figure03,B,G,data/Figure03_G_panel_data.csv,P2_e97e603a4886;P2_6ae5e82cd461,paired Wilcoxon;>=10 cells each compartment;2000-unit bootstrap;BH over18 tests,10;8

@@ -1,0 +1,8 @@
+set.seed(20261201);o<-'phase_1_2/results';out<-list()
+for(co in c('Hugo','GSE65904')){m<-if(co=='Hugo')read.csv(file.path(o,'hugo_raw_patient_manifest.csv'),check.names=F) else read.csv('audit_20261201/data_reaudit/GSE65904_metadata.csv',check.names=F)
+ if(co=='Hugo'){m<-m[m$include=='True',];m$age<-as.numeric(m[['age (yrs)']]);m$sex<-factor(m$gender);m$sqle<-log2(m$SQLE+1);ids<-m$FPKM_column;a<-t(as.matrix(read.csv(file.path(o,'MCP_Hugo_scores.csv'),row.names=1,check.names=F)));b<-as.matrix(read.csv(file.path(o,'EPIC_Hugo_fractions.csv'),row.names=1,check.names=F));colnames(b)<-paste0('EPIC_',colnames(b));a<-cbind(a,b);covars<-c('age','sex')}
+ else{e<-read.csv('phase_1_2/resources/GSE65904_full_log2.csv',row.names=1,check.names=F);m$sqle<-as.numeric(e['SQLE',m$GSM]);m$age<-as.numeric(m$age);m$sex<-factor(m$gender);m$stage<-factor(m[['tumor stage']]);m$tissue<-factor(m$tissue);ids<-m$GSM;a<-t(as.matrix(read.csv(file.path(o,'MCP_GSE65904_scores.csv'),row.names=1,check.names=F)));covars<-c('age','sex','stage','tissue')}
+ a<-a[match(ids,rownames(a)),,drop=F];stopifnot(!anyNA(match(ids,rownames(if(co=='Hugo')a else a))))
+ for(k in colnames(a)){d<-data.frame(sqle=m$sqle,y=a[,k],m[,covars,drop=F]);d<-d[complete.cases(d),];d$age<-rank(d$age);q<-qr(model.matrix(reformulate(covars),d));r<-cor(qr.resid(q,rank(d$sqle)),qr.resid(q,rank(d$y)));df<-nrow(d)-q$rank-1;out[[length(out)+1]]<-data.frame(cohort=co,method_cell=k,n=nrow(d),estimate=r,p=2*pt(-abs(r*sqrt(df/(1-r*r))),df),adjustment=paste(covars,collapse='+'),purity='unavailable; not adjusted')}
+}
+a<-do.call(rbind,out);a$FDR<-p.adjust(a$p,'BH');write.csv(a,file.path(o,'immune_clinical_adjusted.csv'),row.names=F)

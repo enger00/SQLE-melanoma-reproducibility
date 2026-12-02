@@ -1,0 +1,17 @@
+gene,primary15,evidence
+FDFT1,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+HMGCR,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+HMGCS1,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+IDI1,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+LSS,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+MSMO1,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+MVD,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+MVK,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+NSDHL,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+SC5D,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+SQLE,False,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+TM7SF2,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+CYP51A1,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+DHCR7,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+DHCR24,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification
+EBP,True,algebraic recovery from master_tcga7 cho_score; max residual 1.83e-14; not proof of prespecification

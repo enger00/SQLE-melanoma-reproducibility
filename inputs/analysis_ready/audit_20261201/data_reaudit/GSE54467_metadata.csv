@@ -1,0 +1,80 @@
+title,GSM,patient age at primary diagnosis (years),patient sex,patient age at stage iii sample banked (years),survival from stage iii tumour banked (months),survival from primary melanoma (months),patient last status,number of primary melanomas,stage at primary diagnosis 5th edition
+melanoma AJCCstageIII TumourID217,GSM1315904,19,Female,22,110.37,144.76,Alive NSR,1,Stage II
+melanoma AJCCstageIII TumourID125,GSM1315905,53,Male,56,9.04,47.28,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID360,GSM1315906,52,Female,53,11.31,23.28,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID277,GSM1315907,51,Male,52,95.11,111.02,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID23,GSM1315908,47,Male,51,96.62,142.78,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID15,GSM1315909,61,Male,64,16.67,51.35,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID17,GSM1315910,46,Female,52,152.15,231.91,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID340,GSM1315911,61,Male,75,7.73,182.83,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID120,GSM1315912,84,Female,87,16.11,49.71,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID51,GSM1315913,44,Female,44,128.91,129.99,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID205,GSM1315914,64,Male,72,7.92,110.76,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID49,GSM1315915,31,Male,31,100.08,101.16,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID119,GSM1315916,63,Male,65,0.89,21.83,Dead Melanoma,2,Stage II
+melanoma AJCCstageIII TumourID179,GSM1315917,58,Male,59,23.47,36.62,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID349,GSM1315918,56,Male,67,92.35,217.94,Alive NSR,1,Stage Unknown
+melanoma AJCCstageIII TumourID334,GSM1315919,48,Female,57,10.72,120.13,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID83,GSM1315920,69,Male,70,7.66,8.71,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID343,GSM1315921,76,Male,77,6.35,19.79,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID52,GSM1315922,54,Female,55,5.56,19.76,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID356,GSM1315923,82,Male,85,35.08,74.76,Dead Not Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID28,GSM1315924,79,Male,80,72.46,79.79,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID385,GSM1315925,50,Male,54,57.47,99.55,Alive NSR,1,Stage II
+melanoma AJCCstageIII TumourID201,GSM1315926,57,Female,57,5.98,10.19,Alive with Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID288,GSM1315927,32,Male,45,108.13,260.88,Alive NSR,2,Stage I
+melanoma AJCCstageIII TumourID93,GSM1315928,77,Female,78,1.41,19.66,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID394,GSM1315929,56,Male,56,18.90,19.63,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID102,GSM1315930,39,Female,40,7.43,21.47,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID94,GSM1315931,84,Female,87,75.39,103.00,Dead Cause Unknown,3,Stage II
+melanoma AJCCstageIII TumourID237,GSM1315932,57,Female,60,11.90,57.83,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID139,GSM1315933,23,Male,28,43.59,103.20,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID273,GSM1315934,63,Male,66,62.89,100.24,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID322,GSM1315935,53,Male,54,6.21,24.13,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID350,GSM1315936,72,Male,72,96.92,106.85,Alive NSR,2,Stage II
+melanoma AJCCstageIII TumourID196,GSM1315937,60,Male,67,21.63,107.61,Dead Melanoma,2,Stage I
+melanoma AJCCstageIII TumourID47,GSM1315938,67,Male,69,2.30,28.83,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID13,GSM1315939,61,Male,61,9.73,10.85,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID333,GSM1315940,35,Male,54,51.62,284.22,Alive NSR,1,Stage II
+melanoma AJCCstageIII TumourID152,GSM1315941,60,Male,63,63.42,96.23,Dead Not Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID69,GSM1315942,30,Male,30,69.53,70.49,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID142,GSM1315943,66,Male,67,7.07,16.96,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID387,GSM1315944,50,Female,54,22.06,68.75,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID53,GSM1315945,28,Male,30,79.17,103.13,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID233,GSM1315946,58,Male,60,24.72,47.54,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID36,GSM1315947,66,Female,69,7.82,50.63,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID249,GSM1315948,49,Female,57,115.36,219.42,Alive NSR,2,Stage I
+melanoma AJCCstageIII TumourID64,GSM1315949,69,Male,69,12.43,14.89,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID278,GSM1315950,55,Male,56,108.43,109.55,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID126,GSM1315951,52,Male,58,29.46,103.27,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID62,GSM1315952,61,Female,74,6.25,156.26,Dead Cause Unknown,1,Stage I
+melanoma AJCCstageIII TumourID100,GSM1315953,74,Male,75,47.51,61.51,Dead Not Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID173,GSM1315954,40,Male,40,96.39,97.22,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID219,GSM1315955,36,Male,44,116.28,208.08,Alive with Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID74,GSM1315956,70,Female,73,94.85,128.71,Alive NSR,1,Stage II
+melanoma AJCCstageIII TumourID54,GSM1315957,67,Male,67,39.45,40.64,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID149,GSM1315958,53,Male,66,14.93,175.07,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID88,GSM1315959,64,Female,64,120.00,121.12,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID32,GSM1315960,59,Male,61,143.24,170.89,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID25,GSM1315961,78,Male,88,113.06,230.14,Dead Cause Unknown,1,Stage I
+melanoma AJCCstageIII TumourID37,GSM1315962,62,Male,64,97.61,129.27,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID351,GSM1315963,30,Male,63,6.61,403.13,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID61,GSM1315964,40,Female,46,5.79,73.61,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID259,GSM1315965,58,Female,63,62.07,122.17,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID45,GSM1315966,39,Female,40,97.78,114.38,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID30,GSM1315967,49,Male,50,8.42,21.67,Dead Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID103,GSM1315968,50,Male,51,123.91,144.49,Alive NSR,3,Stage II
+melanoma AJCCstageIII TumourID231,GSM1315969,24,Male,24,41.13,41.88,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID396,GSM1315970,70,Female,73,62.07,92.75,Alive NSR,1,Stage II
+melanoma AJCCstageIII TumourID5,GSM1315971,83,Male,86,26.70,62.50,Dead Not Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID172,GSM1315972,68,Female,75,115.99,200.65,Alive NSR,2,Stage I
+melanoma AJCCstageIII TumourID66,GSM1315973,47,Male,47,49.25,50.20,Alive NSR,1,Stage III
+melanoma AJCCstageIII TumourID16,GSM1315974,48,Female,48,70.72,80.19,Alive NSR,1,Stage I
+melanoma AJCCstageIII TumourID234,GSM1315975,52,Male,53,2.20,19.40,Dead Melanoma,1,Stage III
+melanoma AJCCstageIII TumourID366,GSM1315976,60,Female,67,90.87,177.14,Alive with Melanoma,1,Stage I
+melanoma AJCCstageIII TumourID6,GSM1315977,45,Female,50,62.63,124.08,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID232,GSM1315978,68,Female,73,54.64,110.56,Dead Melanoma,4,Stage I
+melanoma AJCCstageIII TumourID43,GSM1315979,78,Male,80,24.46,43.53,Alive Status Unknown,2,Stage I
+melanoma AJCCstageIII TumourID242,GSM1315980,56,Female,56,14.96,23.61,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID1,GSM1315981,74,Female,74,1.74,4.04,Dead Melanoma,1,Stage II
+melanoma AJCCstageIII TumourID194,GSM1315982,66,Male,75,14.56,123.06,Dead Melanoma,1,Stage I

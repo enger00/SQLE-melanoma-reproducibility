@@ -1,0 +1,215 @@
+title,GSM,gender,age,tumor stage,tissue,distant metastasis free survival in days,"distant metastasis free survival (1=death, 0=alive)",disease specific survival in days,"disease specific survival (1=death, 0=alive)"
+Melanoma tumor sample from patient 1,GSM1608593,Male,55,Regional,Lymph node,1714,0,1714,0
+Melanoma tumor sample from patient 2,GSM1608594,Female,39,Regional,Lymph node,NA,NA,353,1
+Melanoma tumor sample from patient 3,GSM1608595,Female,67,Primary,Cutaneous,2127,0,2127,0
+Melanoma tumor sample from patient 4,GSM1608596,Male,56,NA,Lymph node,1442,0,1442,0
+Melanoma tumor sample from patient 5,GSM1608597,Male,46,General,Visceral,NA,NA,66,1
+Melanoma tumor sample from patient 6,GSM1608598,Female,36,Regional,Lymph node,2631,0,2631,0
+Melanoma tumor sample from patient 7,GSM1608599,Male,73,Regional,Lymph node,292,1,2427,0
+Melanoma tumor sample from patient 8,GSM1608600,Male,59,Primary,Cutaneous,1310,0,1310,0
+Melanoma tumor sample from patient 9,GSM1608601,Male,50,Regional,Lymph node,817,0,817,0
+Melanoma tumor sample from patient 10,GSM1608602,Female,77,Regional,Lymph node,1401,1,1401,1
+Melanoma tumor sample from patient 11,GSM1608603,Female,88,Primary,Cutaneous,101,0,101,0
+Melanoma tumor sample from patient 12,GSM1608604,Male,47,Regional,Lymph node,2368,1,3021,1
+Melanoma tumor sample from patient 13,GSM1608605,Male,65,In-transit,Subcutaneous,502,1,643,1
+Melanoma tumor sample from patient 14,GSM1608606,Male,44,Regional,Lymph node,792,1,1344,1
+Melanoma tumor sample from patient 15,GSM1608607,Male,33,Regional,Lymph node,1101,0,1101,0
+Melanoma tumor sample from patient 16,GSM1608608,Female,65,In-transit,Subcutaneous,75,0,75,0
+Melanoma tumor sample from patient 17,GSM1608609,Male,88,Regional,Lymph node,NA,NA,77,1
+Melanoma tumor sample from patient 18,GSM1608610,Male,50,Regional,NA,1099,1,1485,1
+Melanoma tumor sample from patient 19,GSM1608611,Male,85,Regional,Lymph node,65,1,93,0
+Melanoma tumor sample from patient 20,GSM1608612,Male,72,Regional,Lymph node,370,1,849,1
+Melanoma tumor sample from patient 21,GSM1608613,Female,79,Local,Subcutaneous,171,0,171,0
+Melanoma tumor sample from patient 22,GSM1608614,Female,55,Regional,Lymph node,NA,NA,195,1
+Melanoma tumor sample from patient 23,GSM1608615,Female,61,In-transit,Subcutaneous,1266,0,1266,0
+Melanoma tumor sample from patient 24,GSM1608616,Male,68,Regional,Lymph node,6343,0,6343,0
+Melanoma tumor sample from patient 25,GSM1608617,Male,56,Regional,Lymph node,820,0,820,0
+Melanoma tumor sample from patient 26,GSM1608618,Female,46,NA,NA,NA,NA,NA,NA
+Melanoma tumor sample from patient 27,GSM1608619,Male,65,Regional,Lymph node,NA,NA,189,0
+Melanoma tumor sample from patient 28,GSM1608620,Male,65,Regional,Lymph node,372,1,453,1
+Melanoma tumor sample from patient 29,GSM1608621,Male,50,In-transit,Subcutaneous,1220,0,1220,0
+Melanoma tumor sample from patient 30,GSM1608622,Female,82,Regional,NA,559,0,559,0
+Melanoma tumor sample from patient 31,GSM1608623,Male,74,Regional,Lymph node,374,1,834,1
+Melanoma tumor sample from patient 32,GSM1608624,Male,61,Regional,Lymph node,NA,NA,1030,0
+Melanoma tumor sample from patient 33,GSM1608625,Male,51,Regional,Lymph node,3206,0,3206,0
+Melanoma tumor sample from patient 34,GSM1608626,Male,61,Regional,Lymph node,875,1,1199,1
+Melanoma tumor sample from patient 35,GSM1608627,Female,34,Local,Subcutaneous,293,1,5212,0
+Melanoma tumor sample from patient 36,GSM1608628,Male,51,Local,Cutaneous,387,1,592,1
+Melanoma tumor sample from patient 37,GSM1608629,Male,71,Regional,Lymph node,NA,NA,50,0
+Melanoma tumor sample from patient 38,GSM1608630,Male,73,Regional,Lymph node,655,1,1187,0
+Melanoma tumor sample from patient 39,GSM1608631,Female,76,In-transit,Subcutaneous,NA,NA,419,1
+Melanoma tumor sample from patient 40,GSM1608632,Male,88,General,Subcutaneous,NA,NA,208,1
+Melanoma tumor sample from patient 41,GSM1608633,Female,64,General,Subcutaneous,NA,NA,2481,1
+Melanoma tumor sample from patient 42,GSM1608634,Male,78,Regional,Lymph node,267,0,267,0
+Melanoma tumor sample from patient 43,GSM1608635,Male,74,NA,NA,162,1,435,1
+Melanoma tumor sample from patient 44,GSM1608636,Male,56,Regional,Subcutaneous,NA,NA,742,1
+Melanoma tumor sample from patient 45,GSM1608637,Male,70,In-transit,Subcutaneous,97,1,97,1
+Melanoma tumor sample from patient 46,GSM1608638,Male,54,NA,Lymph node,451,0,451,0
+Melanoma tumor sample from patient 47,GSM1608639,Female,NA,NA,NA,3779,0,3779,0
+Melanoma tumor sample from patient 48,GSM1608640,Male,62,General,Visceral,NA,NA,194,1
+Melanoma tumor sample from patient 49,GSM1608641,Male,55,Regional,Lymph node,229,1,2574,0
+Melanoma tumor sample from patient 50,GSM1608642,Male,60,Regional,Lymph node,1260,0,1260,0
+Melanoma tumor sample from patient 51,GSM1608643,Female,58,Regional,NA,561,1,634,0
+Melanoma tumor sample from patient 52,GSM1608644,Male,78,Primary,Cutaneous,22,0,22,0
+Melanoma tumor sample from patient 53,GSM1608645,Male,74,Regional,Lymph node,421,1,591,1
+Melanoma tumor sample from patient 54,GSM1608646,Female,86,Regional,NA,105,0,105,0
+Melanoma tumor sample from patient 55,GSM1608647,Male,65,Regional,Lymph node,NA,NA,1455,0
+Melanoma tumor sample from patient 56,GSM1608648,Male,43,Regional,Lymph node,727,1,1404,1
+Melanoma tumor sample from patient 57,GSM1608649,Female,35,General,Subcutaneous,NA,NA,378,1
+Melanoma tumor sample from patient 58,GSM1608650,Male,39,Regional,Lymph node,2312,1,2530,1
+Melanoma tumor sample from patient 59,GSM1608651,Male,52,In-transit,Subcutaneous,6,1,550,1
+Melanoma tumor sample from patient 60,GSM1608652,Male,59,Regional,Lymph node,3185,0,3185,0
+Melanoma tumor sample from patient 61,GSM1608653,Male,77,Regional,Lymph node,153,1,310,1
+Melanoma tumor sample from patient 62,GSM1608654,Female,71,Primary,Cutaneous,207,1,282,0
+Melanoma tumor sample from patient 63,GSM1608655,Female,54,Regional,Lymph node,3315,0,3315,0
+Melanoma tumor sample from patient 64,GSM1608656,Male,61,Regional,Lymph node,NA,NA,275,1
+Melanoma tumor sample from patient 65,GSM1608657,Male,70,Regional,Lymph node,3582,0,3582,0
+Melanoma tumor sample from patient 66,GSM1608658,Male,73,Regional,Lymph node,79,1,484,0
+Melanoma tumor sample from patient 67,GSM1608659,Female,77,Primary,Cutaneous,731,0,731,0
+Melanoma tumor sample from patient 68,GSM1608660,Female,81,Regional,Lymph node,875,0,875,0
+Melanoma tumor sample from patient 69,GSM1608661,Male,58,General,Subcutaneous,NA,NA,12,1
+Melanoma tumor sample from patient 70,GSM1608662,Male,53,Regional,Lymph node,280,1,642,1
+Melanoma tumor sample from patient 71,GSM1608663,Female,74,Regional,Lymph node,331,1,461,0
+Melanoma tumor sample from patient 72,GSM1608664,Female,71,Regional,Lymph node,1406,0,1406,0
+Melanoma tumor sample from patient 73,GSM1608665,Male,39,Regional,Lymph node,1143,1,1329,1
+Melanoma tumor sample from patient 74,GSM1608666,Female,46,Regional,Lymph node,1172,0,1172,0
+Melanoma tumor sample from patient 75,GSM1608667,Female,43,Local,Subcutaneous,164,0,164,0
+Melanoma tumor sample from patient 76,GSM1608668,Male,48,Regional,Lymph node,312,1,365,1
+Melanoma tumor sample from patient 77,GSM1608669,Male,52,NA,Subcutaneous,282,1,2584,0
+Melanoma tumor sample from patient 78,GSM1608670,Male,63,General,Visceral,NA,NA,2619,0
+Melanoma tumor sample from patient 79,GSM1608671,Male,71,Regional,Lymph node,21,1,399,1
+Melanoma tumor sample from patient 80,GSM1608672,Female,55,Regional,Lymph node,5530,0,5530,0
+Melanoma tumor sample from patient 81,GSM1608673,Male,75,Primary,Cutaneous,6097,0,6097,0
+Melanoma tumor sample from patient 82,GSM1608674,Male,56,Local,Cutaneous,1312,0,1312,0
+Melanoma tumor sample from patient 83,GSM1608675,Female,59,Regional,NA,58,1,120,1
+Melanoma tumor sample from patient 84,GSM1608676,Female,65,Regional,Subcutaneous,249,1,340,0
+Melanoma tumor sample from patient 85,GSM1608677,Female,34,Regional,Lymph node,338,1,429,1
+Melanoma tumor sample from patient 86,GSM1608678,Female,80,Primary,Cutaneous,6453,0,6453,0
+Melanoma tumor sample from patient 87,GSM1608679,Male,59,Primary,Cutaneous,1313,0,1313,0
+Melanoma tumor sample from patient 88,GSM1608680,Male,65,Regional,NA,NA,NA,279,1
+Melanoma tumor sample from patient 89,GSM1608681,Female,75,Regional,Lymph node,1112,0,1112,0
+Melanoma tumor sample from patient 90,GSM1608682,Female,56,General,Visceral,NA,NA,111,0
+Melanoma tumor sample from patient 91,GSM1608683,Female,63,Regional,NA,NA,NA,195,1
+Melanoma tumor sample from patient 92,GSM1608684,Male,81,Regional,Lymph node,734,0,734,0
+Melanoma tumor sample from patient 93,GSM1608685,Male,57,Regional,Lymph node,NA,NA,542,1
+Melanoma tumor sample from patient 94,GSM1608686,Male,22,General,Subcutaneous,NA,NA,82,1
+Melanoma tumor sample from patient 95,GSM1608687,Male,76,Local,Subcutaneous,185,1,303,1
+Melanoma tumor sample from patient 96,GSM1608688,Female,76,Regional,Lymph node,NA,NA,91,1
+Melanoma tumor sample from patient 97,GSM1608689,Male,78,Primary,Cutaneous,13,1,51,0
+Melanoma tumor sample from patient 98,GSM1608690,Male,77,In-transit,Subcutaneous,338,1,455,1
+Melanoma tumor sample from patient 99,GSM1608691,Male,71,General,Subcutaneous,NA,NA,71,0
+Melanoma tumor sample from patient 100,GSM1608692,Female,71,Regional,Lymph node,424,0,424,0
+Melanoma tumor sample from patient 101,GSM1608693,Male,83,Regional,Lymph node,574,1,574,1
+Melanoma tumor sample from patient 102,GSM1608694,Female,68,Regional,Lymph node,161,1,1027,0
+Melanoma tumor sample from patient 103,GSM1608695,Male,66,Regional,NA,5632,0,5632,0
+Melanoma tumor sample from patient 104,GSM1608696,Female,79,Regional,Lymph node,1429,0,1429,0
+Melanoma tumor sample from patient 105,GSM1608697,Female,62,Regional,Lymph node,145,1,303,1
+Melanoma tumor sample from patient 106,GSM1608698,Male,65,Regional,Lymph node,333,0,333,0
+Melanoma tumor sample from patient 107,GSM1608699,Male,73,General,Visceral,NA,NA,82,1
+Melanoma tumor sample from patient 108,GSM1608700,Male,84,NA,Lymph node,379,1,493,1
+Melanoma tumor sample from patient 109,GSM1608701,Male,77,Local,Cutaneous,170,0,170,0
+Melanoma tumor sample from patient 110,GSM1608702,Male,58,Regional,Lymph node,295,1,358,0
+Melanoma tumor sample from patient 111,GSM1608703,Female,67,Regional,Lymph node,2239,0,2239,0
+Melanoma tumor sample from patient 112,GSM1608704,Female,52,Regional,Lymph node,NA,NA,126,1
+Melanoma tumor sample from patient 113,GSM1608705,Female,64,Regional,NA,2319,0,2319,0
+Melanoma tumor sample from patient 114,GSM1608706,Male,61,Primary,Cutaneous,40,1,707,1
+Melanoma tumor sample from patient 115,GSM1608707,Male,63,Regional,Lymph node,229,1,1325,1
+Melanoma tumor sample from patient 116,GSM1608708,Male,62,Regional,Lymph node,69,1,137,1
+Melanoma tumor sample from patient 117,GSM1608709,Male,71,Regional,Lymph node,897,1,1432,1
+Melanoma tumor sample from patient 118,GSM1608710,Female,66,General,Visceral,NA,NA,6,1
+Melanoma tumor sample from patient 119,GSM1608711,Female,49,General,Visceral,NA,NA,158,0
+Melanoma tumor sample from patient 120,GSM1608712,Female,81,Regional,Lymph node,NA,NA,386,1
+Melanoma tumor sample from patient 121,GSM1608713,Female,47,Regional,Lymph node,469,1,652,0
+Melanoma tumor sample from patient 122,GSM1608714,Female,25,Regional,Lymph node,5005,0,5005,0
+Melanoma tumor sample from patient 123,GSM1608715,Female,74,Regional,Lymph node,186,0,186,0
+Melanoma tumor sample from patient 124,GSM1608716,Male,86,In-transit,Subcutaneous,73,1,89,0
+Melanoma tumor sample from patient 125,GSM1608717,Female,67,Regional,Lymph node,405,1,442,1
+Melanoma tumor sample from patient 126,GSM1608718,Male,59,Regional,Lymph node,160,1,650,1
+Melanoma tumor sample from patient 127,GSM1608719,Male,60,Regional,Lymph node,307,0,307,0
+Melanoma tumor sample from patient 128,GSM1608720,Male,81,Regional,Lymph node,4450,1,4450,0
+Melanoma tumor sample from patient 129,GSM1608721,Female,59,Regional,Lymph node,NA,NA,188,1
+Melanoma tumor sample from patient 130,GSM1608722,Male,65,In-transit,Subcutaneous,727,1,1222,1
+Melanoma tumor sample from patient 131,GSM1608723,Male,77,Regional,Lymph node,288,1,1231,0
+Melanoma tumor sample from patient 132,GSM1608724,Male,67,Regional,Lymph node,20,1,623,1
+Melanoma tumor sample from patient 133,GSM1608725,Female,84,General,Subcutaneous,NA,NA,197,1
+Melanoma tumor sample from patient 134,GSM1608726,Male,63,Regional,Lymph node,NA,NA,318,0
+Melanoma tumor sample from patient 135,GSM1608727,Male,33,Regional,Lymph node,235,1,380,1
+Melanoma tumor sample from patient 136,GSM1608728,Male,32,Regional,Lymph node,1912,0,1912,0
+Melanoma tumor sample from patient 137,GSM1608729,Male,82,Primary,Cutaneous,354,1,420,0
+Melanoma tumor sample from patient 138,GSM1608730,Female,44,Local,Other,NA,NA,526,1
+Melanoma tumor sample from patient 139,GSM1608731,Female,71,Regional,Lymph node,NA,NA,212,0
+Melanoma tumor sample from patient 140,GSM1608732,Female,65,Regional,Lymph node,461,1,880,0
+Melanoma tumor sample from patient 141,GSM1608733,Male,31,General,Subcutaneous,NA,NA,375,1
+Melanoma tumor sample from patient 142,GSM1608734,Male,60,Regional,Lymph node,116,1,262,1
+Melanoma tumor sample from patient 143,GSM1608735,Male,70,Regional,Lymph node,56,1,56,1
+Melanoma tumor sample from patient 144,GSM1608736,Female,45,In-transit,Subcutaneous,NA,NA,356,1
+Melanoma tumor sample from patient 145,GSM1608737,Male,60,Regional,NA,476,1,476,1
+Melanoma tumor sample from patient 146,GSM1608738,Female,NA,Primary,Cutaneous,NA,NA,NA,NA
+Melanoma tumor sample from patient 147,GSM1608739,Male,89,Regional,Lymph node,NA,NA,638,1
+Melanoma tumor sample from patient 148,GSM1608740,Female,63,In-transit,Lymph node,NA,NA,435,1
+Melanoma tumor sample from patient 149,GSM1608741,Male,64,Primary,Cutaneous,43,0,43,0
+Melanoma tumor sample from patient 150,GSM1608742,Male,73,Regional,Lymph node,NA,NA,42,1
+Melanoma tumor sample from patient 151,GSM1608743,Male,71,In-transit,Subcutaneous,NA,NA,337,1
+Melanoma tumor sample from patient 152,GSM1608744,Male,68,Regional,Subcutaneous,NA,NA,392,1
+Melanoma tumor sample from patient 153,GSM1608745,Male,63,General,Lymph node,NA,NA,593,1
+Melanoma tumor sample from patient 154,GSM1608746,Female,48,Regional,Lymph node,110,1,957,1
+Melanoma tumor sample from patient 155,GSM1608747,Female,77,Regional,Lymph node,678,0,678,0
+Melanoma tumor sample from patient 156,GSM1608748,Female,87,Primary,Cutaneous,324,0,324,0
+Melanoma tumor sample from patient 157,GSM1608749,Female,55,General,Visceral,NA,NA,634,1
+Melanoma tumor sample from patient 158,GSM1608750,Female,29,Regional,Lymph node,647,0,647,0
+Melanoma tumor sample from patient 159,GSM1608751,Female,67,Regional,Lymph node,235,1,732,1
+Melanoma tumor sample from patient 160,GSM1608752,Female,91,Local,Cutaneous,252,0,252,0
+Melanoma tumor sample from patient 161,GSM1608753,Male,58,Regional,Lymph node,357,1,411,1
+Melanoma tumor sample from patient 162,GSM1608754,Male,72,Regional,Lymph node,155,1,336,1
+Melanoma tumor sample from patient 163,GSM1608755,Male,62,Regional,Lymph node,114,1,132,1
+Melanoma tumor sample from patient 164,GSM1608756,Female,70,Regional,Lymph node,861,0,861,0
+Melanoma tumor sample from patient 165,GSM1608757,Female,62,Regional,Lymph node,1779,0,1779,0
+Melanoma tumor sample from patient 166,GSM1608758,Male,70,Local,Subcutaneous,1897,1,1958,1
+Melanoma tumor sample from patient 167,GSM1608759,Male,70,Regional,Lymph node,NA,NA,93,1
+Melanoma tumor sample from patient 168,GSM1608760,Female,69,NA,NA,18,1,72,1
+Melanoma tumor sample from patient 169,GSM1608761,Female,47,Regional,Lymph node,177,1,461,1
+Melanoma tumor sample from patient 170,GSM1608762,Male,69,General,Visceral,NA,NA,456,0
+Melanoma tumor sample from patient 171,GSM1608763,Male,41,Regional,Lymph node,811,1,2175,0
+Melanoma tumor sample from patient 172,GSM1608764,Male,55,Regional,Lymph node,2800,0,2800,0
+Melanoma tumor sample from patient 173,GSM1608765,Male,52,Regional,Lymph node,NA,NA,66,1
+Melanoma tumor sample from patient 174,GSM1608766,Female,67,General,Cutaneous,NA,NA,307,0
+Melanoma tumor sample from patient 175,GSM1608767,Female,68,Regional,Lymph node,NA,NA,44,1
+Melanoma tumor sample from patient 176,GSM1608768,Female,74,Regional,Lymph node,1035,0,1035,0
+Melanoma tumor sample from patient 177,GSM1608769,Female,58,Regional,Lymph node,194,0,194,0
+Melanoma tumor sample from patient 178,GSM1608770,Female,57,Regional,Lymph node,3363,0,3363,0
+Melanoma tumor sample from patient 179,GSM1608771,Male,72,Regional,Lymph node,15,1,163,1
+Melanoma tumor sample from patient 180,GSM1608772,Male,61,Regional,Lymph node,222,1,523,0
+Melanoma tumor sample from patient 181,GSM1608773,Male,53,Local,Subcutaneous,511,0,511,0
+Melanoma tumor sample from patient 182,GSM1608774,Male,73,Regional,Lymph node,NA,NA,411,1
+Melanoma tumor sample from patient 183,GSM1608775,Male,55,Regional,Lymph node,NA,NA,85,1
+Melanoma tumor sample from patient 184,GSM1608776,NA,NA,NA,NA,NA,NA,NA,NA
+Melanoma tumor sample from patient 185,GSM1608777,Female,66,Regional,Lymph node,394,1,682,1
+Melanoma tumor sample from patient 186,GSM1608778,Male,64,Regional,Lymph node,344,1,629,1
+Melanoma tumor sample from patient 187,GSM1608779,Male,65,Regional,Lymph node,NA,NA,165,1
+Melanoma tumor sample from patient 188,GSM1608780,Female,52,General,NA,NA,NA,189,1
+Melanoma tumor sample from patient 189,GSM1608781,Male,40,Regional,Lymph node,NA,NA,66,0
+Melanoma tumor sample from patient 190,GSM1608782,Female,30,Regional,Lymph node,1479,0,1479,0
+Melanoma tumor sample from patient 191,GSM1608783,Female,34,General,Subcutaneous,NA,NA,64,1
+Melanoma tumor sample from patient 192,GSM1608784,Female,54,Regional,Lymph node,174,0,174,0
+Melanoma tumor sample from patient 193,GSM1608785,Male,66,Regional,Lymph node,498,1,1182,1
+Melanoma tumor sample from patient 194,GSM1608786,Female,79,Regional,Lymph node,1208,1,1253,1
+Melanoma tumor sample from patient 195,GSM1608787,Female,82,Primary,Cutaneous,685,0,685,0
+Melanoma tumor sample from patient 196,GSM1608788,Female,48,General,Visceral,NA,NA,491,1
+Melanoma tumor sample from patient 197,GSM1608789,Male,51,Regional,Lymph node,594,1,736,1
+Melanoma tumor sample from patient 198,GSM1608790,Male,77,Regional,Lymph node,532,1,1097,1
+Melanoma tumor sample from patient 199,GSM1608791,Male,72,Regional,Lymph node,NA,NA,789,0
+Melanoma tumor sample from patient 200,GSM1608792,Male,75,Regional,Lymph node,336,1,519,0
+Melanoma tumor sample from patient 201,GSM1608793,Male,71,Regional,Lymph node,1784,0,1784,0
+Melanoma tumor sample from patient 202,GSM1608794,Female,64,Regional,Lymph node,147,1,566,0
+Melanoma tumor sample from patient 203,GSM1608795,Female,73,Regional,Lymph node,1379,0,1379,0
+Melanoma tumor sample from patient 204,GSM1608796,Male,85,General,Subcutaneous,NA,NA,851,0
+Melanoma tumor sample from patient 205,GSM1608797,Female,NA,NA,NA,NA,NA,NA,NA
+Melanoma tumor sample from patient 206,GSM1608798,Male,36,In-transit,Subcutaneous,207,1,308,0
+Melanoma tumor sample from patient 207,GSM1608799,Female,66,Regional,Lymph node,2890,0,2890,0
+Melanoma tumor sample from patient 208,GSM1608800,Male,37,Regional,Cutaneous,NA,NA,638,1
+Melanoma tumor sample from patient 209,GSM1608801,Male,67,In-transit,Lymph node,135,1,295,1
+Melanoma tumor sample from patient 210,GSM1608802,Female,38,Regional,Lymph node,NA,NA,154,1
+Melanoma tumor sample from patient 211,GSM1608803,Female,40,Regional,Lymph node,66,1,194,1
+Melanoma tumor sample from patient 212,GSM1608804,Female,42,Regional,NA,NA,NA,145,1
+Melanoma tumor sample from patient 213,GSM1608805,Female,72,Regional,Lymph node,140,1,1194,0
+Melanoma tumor sample from patient 214,GSM1608806,Male,53,Regional,Lymph node,1491,0,1491,0

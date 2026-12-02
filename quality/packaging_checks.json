@@ -1,0 +1,16 @@
+{
+  "source_files_checked_unchanged": 258,
+  "formal_supplement_component_tables": 18,
+  "plot_smoke_test": "PASSED: R source ran in independent workspace in PDF-only mode",
+  "generated_test_PDFs": 39,
+  "frozen_input_checks": 123,
+  "sensitive_document_allowlist_check": "No manuscript, Office application/ethics document, histology photograph or unverified pathology PPT included",
+  "credential_pattern_scan": "No supported credential pattern found; not a guarantee of complete privacy review",
+  "public_reuse_license": "No additional code reuse license granted, per user instruction",
+  "statistics_rerun": false,
+  "full_raw_data_inference_pipeline_tested": false,
+  "full_600dpi_export_reexecuted_in_packaging": false,
+  "historical_files_written": false,
+  "network_upload_or_publication": false,
+  "failed_attempt": "Initial local export staging failed because the staging helper did not recurse into a CSV subfolder. Fixed only wrapper recursion; subsequent run succeeded. No scientific code or input changed to resolve it."
+}

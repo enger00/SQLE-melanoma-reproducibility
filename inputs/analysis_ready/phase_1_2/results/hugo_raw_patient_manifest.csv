@@ -1,0 +1,29 @@
+sample,GSM,patient id,anti-pd-1 response,study site,gender,age (yrs),disease status,overall survival (days),vital status,previous mapki,anatomical location,nras,nf1,braf,treatment,biopsy time,tissue,stranded/unstranded rnaseq,FPKM_column,FPKM_SQLE,SQLE,include
+Pt1,GSM2069823,Pt1,Progressive Disease,UCLA,F,66,M1b,607,Dead,N,"L post. Thigh, inf., SC",Q61L,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt1.baseline,10.95835,2.8974733391899647,True
+Pt2,GSM2069824,Pt2,Partial Response,UCLA,M,55,M1c,927,Alive,N,Lung,,"Frame_Shift_Ins H31fs, Splice_Site",,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt2.baseline,8.46031,1.789935123841787,True
+Pt4,GSM2069825,Pt4,Partial Response,UCLA,M,62,M1c,948,Alive,Y,Adrenal,,S2597*,L331F,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt4.baseline,51.71215,8.63618320761852,True
+Pt5,GSM2069826,Pt5,Partial Response,UCLA,M,61,M1c,439,Alive,N,"L Chestwall, SC",,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt5.baseline,22.93285,37.85565745918494,True
+Pt6,GSM2069827,Pt6,Partial Response,UCLA,M,51,M1c,882,Alive,Y,"L forearm, SC",,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt6.baseline,2.0477,0.2834340664477281,True
+Pt7,GSM2069828,Pt7,Progressive Disease,UCLA,F,55,M1c,662,Dead,N,"Crown/scalp, SC",,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt7.baseline,30.6884,3.2859497330621092,True
+Pt8,GSM2069829,Pt8,Complete Response,UCLA,M,69,M1a,NA,Alive,N,"R leg, SC",,,V600R,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt8.baseline,23.8279,4.232779350439996,True
+Pt9,GSM2069830,Pt9,Complete Response,UCLA,M,68,M0,1054,Alive,N,"L forearm, SC",,,V600K,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt9.baseline,21.7776,5.5852139405366525,True
+Pt10,GSM2069831,Pt10,Progressive Disease,UCLA,M,60,M1a,387,Alive,Y,"Neck, SC",,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt10.baseline,75.96095,13.655919189135135,True
+Pt12,GSM2069832,Pt12,Progressive Disease,UCLA,M,59,M1c,327,Dead,N,"L lower abdomen, SC",,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt12.baseline,52.2693,6.121007599664566,True
+Pt13,GSM2069833,Pt13,Complete Response,UCLA,F,53,M1c,917,Alive,N,"Lower back, SC",,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt13.baseline,24.1125,6.777270649528096,True
+Pt14,GSM2069834,Pt14,Progressive Disease,UCLA,F,27,M1c,54,Alive,N,"R neck, SC",,R2349C,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt14.baseline,22.63365,7.578127667943614,True
+Pt15,GSM2069835,Pt15,Partial Response,UCLA,M,70,M1b,980,Dead,Y,"R clavicle, LN",G13D,Q1255*,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt15.baseline,15.5954,2.2933256001243927,True
+Pt16,GSM2069836,Pt16,Progressive Disease,UCLA,M,19,M1b,186,Dead,Y,Lung,,,V600E,Pembrolizumab,on-treatment,Melanoma biopsies,unstranded,Pt16.OnTx,8.18424,10.747305008311066,False
+Pt19,GSM2069837,Pt19,Partial Response,UCLA,M,45,M1c,1060,Alive,N,"Chest, SC",Q61K,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt19.baseline,11.4945,1.3698718741137828,True
+Pt20,GSM2069838,Pt20,Progressive Disease,UCLA,F,63,M1c,337,Dead,N,L clavicle,Q61R,K615K Splice Site,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt20.baseline,27.314,2.562134770582985,True
+Pt22,GSM2069839,Pt22,Progressive Disease,UCLA,M,55,M1c,182,Dead,N,"Left Flank, SC",,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt22.baseline,17.68645,6.636160057805528,True
+Pt23,GSM2069840,Pt23,Progressive Disease,UCLA,M,63,M1c,103,Dead,Y,"Left Leg, SC",,,V600K,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt23.baseline,17.34165,1.4315187847526218,True
+Pt25,GSM2069841,Pt25,Progressive Disease,UCLA,M,74,M1c,262,Dead,Y,L Outer Inguinal,,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt25.baseline,14.83665,1.5697379208119644,True
+Pt27A,GSM2069842,Pt27,Complete Response,UCLA,M,83,M1c,548,Alive,N,R upper arm,T50I,,,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt27A.baseline,17.18395,4.910899832254257,False
+Pt27B,GSM2069843,Pt27,Complete Response,UCLA,M,83,M1c,548,Alive,N,R upper back,T50I,,,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt27B.baseline,15.035,7.409209376466253,False
+Pt28,GSM2069844,Pt28,Partial Response,UCLA,M,82,M1c,439,Dead,N,"Scalp, SC",,R1653C,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt28.baseline,102.4755,18.59928999032162,True
+Pt29,GSM2069845,Pt29,Progressive Disease,UCLA,M,84,M1c,269,Dead,Y,Lung,,,,Pembrolizumab,pre-treatment,Melanoma biopsies,unstranded,Pt29.baseline,20.92665,2.8258426964516694,True
+Pt31,GSM2069846,Pt31,Progressive Disease,VIC,M,47,M1c,704,Alive,N,Sigmoid colon,,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt31.baseline,32.759,40.787968397702365,True
+Pt32,GSM2069847,Pt32,Progressive Disease,VIC,M,47,M1c,171,Dead,Y,Abdominal wall,,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt32.baseline,9.6957,18.40783763931354,True
+Pt35,GSM2069848,Pt35,Partial Response,VIC,F,65,M1c,427,Alive,Y,Flank,,,V600E,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt35.baseline,17.4963,34.56245835086682,True
+Pt37,GSM2069849,Pt37,Partial Response,VIC,F,70,M1c,364,Alive,Y,Small bowel,,,"K483T, D594N",Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt37.baseline,6.18761,7.409322564625484,True
+Pt38,GSM2069850,Pt38,Partial Response,VIC,F,57,M1c,448,Alive,Y,"Cervical, LN",,,,Pembrolizumab,pre-treatment,Melanoma biopsies,stranded,Pt38.baseline,16.0921,25.94036203570411,True

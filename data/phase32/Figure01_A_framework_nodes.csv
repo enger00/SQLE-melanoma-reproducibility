@@ -1,0 +1,16 @@
+"x","y","w","h","label","color"
+0.29,0.77,0.54,0.36,"Bulk melanoma transcriptomes
+TCGA: 443 specimens / 441 patients
+GSE65904: 214; GSE54467: 79; Hugo: 25","#3C78A8"
+0.79,0.77,0.39,0.36,"Single-cell expression mapping
+Discovery: 4,645 cells / 19 tumors
+New-derived: 2,987 cells / 17 labels","#8064A2"
+0.17,0.23,0.29,0.33,"15-gene cholesterol score
+SQLE excluded
+441 TCGA patients","#D8A34F"
+0.49,0.23,0.29,0.33,"Immune features / GSEA
+384 adjusted / 441 ranked
+Parallel analysis populations","#398B7C"
+0.82,0.23,0.31,0.33,"Exploratory clinical analysis
+TCGA: 382 patients / 189 events
+Baseline anti-PD-1: 49 / 25 / 115","#7E8991"

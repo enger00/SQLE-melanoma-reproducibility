@@ -1,0 +1,7 @@
+cohort,method,celltype,model,n,rho,low,high,p,CI_method,FDR,source_file,analysis_family,grade,result_id
+TCGA,signature,immune,crude,384,-0.216109151944661,-0.309491562655214,-0.118598231220582,1.94046029944808e-05,Fisher-z approximate partial Spearman,1.94046029944808e-05,results/TCGA_immune_results.csv,TCGA_immune,B,P2_ce90c0600d34
+TCGA,signature,immune,purity,384,-0.175053693230583,-0.270515036583894,-0.0761834761979732,0.0005789705509255,Fisher-z approximate partial Spearman,0.0005789705509255,results/TCGA_immune_results.csv,TCGA_immune,B,P2_7616659d78db
+TCGA,signature,immune,clinical_purity,384,-0.186326632687634,-0.282020946782956,-0.0869614317378304,0.0002750824793805,Fisher-z approximate partial Spearman,0.0002750824793805,results/TCGA_immune_results.csv,TCGA_immune,B,P2_f20a6e61cd5e
+TCGA,signature,checkpoint,crude,384,-0.217295954698043,-0.310617130303913,-0.119825815067098,1.7416861404623e-05,Fisher-z approximate partial Spearman,1.94046029944808e-05,results/TCGA_immune_results.csv,TCGA_immune,B,P2_a8e118cd775f
+TCGA,signature,checkpoint,purity,384,-0.178455406537096,-0.27376639618211,-0.0796735697555864,0.0004493977177799,Fisher-z approximate partial Spearman,0.0005789705509255,results/TCGA_immune_results.csv,TCGA_immune,B,P2_5f428c24b188
+TCGA,signature,checkpoint,clinical_purity,384,-0.199373740686318,-0.294446204360955,-0.100393621155531,9.7198236976657e-05,Fisher-z approximate partial Spearman,0.0001943964739533,results/TCGA_immune_results.csv,TCGA_immune,B,P2_7dc8f8eb5a58

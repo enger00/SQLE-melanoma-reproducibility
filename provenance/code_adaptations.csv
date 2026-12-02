@@ -1,0 +1,6 @@
+source,output,change
+phase_1_2/clinical_docking.py,code/analysis/phase_1_2/clinical_response.py,Exact original pre-marker analysis retained; excluded docking/CNA sections and unused RDKit imports only. No statistical expression edited.
+phase_1_2/sensitivity.R,code/analysis/phase_1_2/sensitivity_clinical.R,Exact original pre-marker analysis retained; excluded docking/CNA sections and unused RDKit imports only. No statistical expression edited.
+phase_1_2/adjusted_external.R,code/analysis/phase_1_2/adjusted_external_immune.R,Exact original pre-marker analysis retained; excluded docking/CNA sections and unused RDKit imports only. No statistical expression edited.
+phase_2_1_1_figures/make_figures.R,code/plotting/phase211_definitions.R,Original plotting/data-validation definitions through main F3 object; original copy/export/manifest tail omitted. New wrapper exports the same R objects in a new workspace.
+phase_3_2/R_scripts/plot_new_figures.R,code/plotting/phase32_frozen_plots.R,"Only locale portability and optional PDF-only export return added. Frozen data, plot definitions and numerical/statistical labels unchanged."

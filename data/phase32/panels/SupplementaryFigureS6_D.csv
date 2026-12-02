@@ -1,0 +1,24 @@
+﻿source_file,model,term,chisq,df,p,original_result_id,note
+phase_1_2/results/PH_primary_first_1.csv,1,z,0.613749282834985,1,0.433379621189603,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_1.csv,1,GLOBAL,0.613749282834985,1,0.433379621189603,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,z,0.870081711323847,1,0.350932688487889,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,age,0.103674701557421,1,0.747463633082323,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,sex,0.417956298733414,1,0.517958576970175,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,stage,5.72852807534408,3,0.125591376628608,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,site,0.155444480160951,1,0.693385784697045,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_2.csv,2,GLOBAL,6.72643226471298,7,0.457908550507192,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,z,0.616865626776792,1,0.432214428960469,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,age,0.218497823635351,1,0.640186892735647,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,sex,0.289666547787461,1,0.590434293539513,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,stage,5.48431445438715,3,0.139579802515889,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,site,0.687630176485131,1,0.406971617060295,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,purity,0.0101403720887865,1,0.919789076141774,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_3.csv,3,GLOBAL,7.09457209143285,8,0.526464332676567,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,z,0.991874251386644,1,0.31928472214884,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,age,0.396705319885853,1,0.528795690893262,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,sex,0.310954547380488,1,0.577095026833433,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,stage,5.07605606574464,3,0.16631191137831,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,site,0.2383266861311,1,0.625417290864289,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,purity,0.0167230909486296,1,0.897106194821236,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,immune,3.91504121364054,1,0.0478558419661864,,source diagnostic table; original statistical ID not assigned
+phase_1_2/results/PH_primary_first_4.csv,4,GLOBAL,11.514130055591,9,0.242105782620599,,source diagnostic table; original statistical ID not assigned

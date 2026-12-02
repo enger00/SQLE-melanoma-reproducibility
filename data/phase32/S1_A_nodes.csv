@@ -1,0 +1,23 @@
+"x","y","w","h","label"
+0.5,0.84,0.85,0.22,"TCGA input: 443 expression specimens / 441 patients"
+0.085,0.3,0.15,0.36,"Selected
+expression
+441 patients"
+0.25,0.3,0.15,0.36,"Purity
+available
+433 specimens
+431 patients"
+0.415,0.3,0.15,0.36,"Complete
+correlations
+384 patients"
+0.58,0.3,0.15,0.36,"Positive-time
+survival
+425 patients"
+0.745,0.3,0.15,0.36,"Clinical
+complete
+survival
+390 patients"
+0.91,0.3,0.15,0.36,"Common Cox
+set
+382 patients
+189 events"
