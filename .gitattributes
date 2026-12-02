@@ -1,0 +1,2 @@
+# Preserve the frozen CSV/code/export bytes and their SHA256 across Git clients.
+* -text
