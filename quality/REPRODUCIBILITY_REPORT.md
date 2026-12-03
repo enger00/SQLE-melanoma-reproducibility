@@ -19,3 +19,5 @@ No code reuse license was granted, per author instruction. No manuscript, ethics
 ## Release integrity
 
 FILE_MANIFEST.csv lists repository-relative paths, sizes and SHA256; SHA256SUMS.txt includes that manifest and excludes itself. The manifest excludes itself and SHA256SUMS.txt to avoid circular hashes. outputs/ and cache files are never part of this release. Source scientific IDs and numerical CSV fields are not rewritten. New wrapper/source-generation code and metadata do not alter frozen estimates.
+
+Subsequent replay is documented in root CORE_STATISTICAL_REPLAY.md and replay/. Upstream reconstruction remains incomplete.

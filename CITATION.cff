@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite the final study when available and identify the exact repository release used. This manuscript is currently unpublished."
-title: "SQLE expression, cholesterol-biosynthesis transcriptional programs and immune features in cutaneous melanoma: reproducibility materials"
+message: "Please cite this unpublished study and identify the exact repository commit used."
+title: "SQLE expression tracks cholesterol biosynthesis transcriptional programs and context-dependent immune features in cutaneous melanoma: reproducibility materials"
 type: software
 authors:
   - family-names: Wu
@@ -9,5 +9,7 @@ authors:
     given-names: Zhaohui
   - family-names: Yi
     given-names: Yun
-version: 1.0.0-preparation
-abstract: "Frozen-data plotting and reference analysis materials for a retrospective melanoma transcriptomic study. No article DOI or online repository release is claimed."
+repository-code: "https://github.com/enger00/SQLE-melanoma-reproducibility"
+url: "https://github.com/enger00/SQLE-melanoma-reproducibility"
+abstract: "Unpublished retrospective multi-cohort transcriptomic study. File verification, frozen-data plotting and locally replayed statistical results have separate documented scopes."
+version: "1.0.0"

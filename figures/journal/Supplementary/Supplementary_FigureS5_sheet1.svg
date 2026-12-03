@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='510.24pt' height='600.94pt' viewBox='0 0 510.24 600.94'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ='>
+    <rect x='0.00' y='0.00' width='510.24' height='600.94' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHw1MTAuMjR8MC4wMHw0NC41MQ=='>
+    <rect x='0.00' y='0.00' width='510.24' height='44.51' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw0NC41MQ==)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<text x='22.96' y='15.33' style='font-size: 10.50px; font-weight: bold; font-family: "Arial";' textLength='247.50px' lengthAdjust='spacingAndGlyphs'>Single-cell compartment comparison sensitivities</text>
+<text x='22.96' y='36.76' style='font-size: 8.20px;fill: #505A61; font-family: "Arial";' textLength='320.59px' lengthAdjust='spacingAndGlyphs'>a-f: every 5/10/20-cell threshold. Native expression/score scales remain dataset-specific.</text>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHw1MTAuMjR8NDQuNTF8NjAwLjk0'>
+    <rect x='0.00' y='44.51' width='510.24' height='556.43' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8NDQuNTF8NjAwLjk0)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHwyNTUuMTJ8NDQuNTF8MjI5Ljk5'>
+    <rect x='0.00' y='44.51' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8NDQuNTF8MjI5Ljk5)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8NDQuNTF8MjI5Ljk5)'>
+<rect x='0.00' y='44.51' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMTYuOTR8MjQ4LjE0fDcxLjUzfDIwMi4zNg=='>
+    <rect x='16.94' y='71.53' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTYuOTR8MjQ4LjE0fDcxLjUzfDIwMi4zNg==)'>
+<rect x='16.94' y='71.53' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='38.71' y1='202.36' x2='38.71' y2='71.53' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='117.07' y1='92.19' x2='226.37' y2='92.19' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='117.07' y1='133.50' x2='222.61' y2='133.50' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='117.07' y1='174.82' x2='226.37' y2='174.82' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<circle cx='197.94' cy='92.19' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='168.61' cy='133.50' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='197.94' cy='174.82' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<text x='27.45' y='84.10' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='27.45' y='125.42' style='font-size: 8.20px; font-family: "Arial";' textLength='66.17px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=10</text>
+<text x='27.45' y='166.73' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=7</text>
+<text x='27.45' y='104.96' style='font-size: 8.00px; font-family: "Arial";' textLength='177.05px' lengthAdjust='spacingAndGlyphs'>45.076 [22.184, 53.125]; P=9.77e-04; q=0.005859</text>
+<text x='27.45' y='146.28' style='font-size: 8.00px; font-family: "Arial";' textLength='178.83px' lengthAdjust='spacingAndGlyphs'>36.774 [22.184, 52.058]; P=0.001953; q=0.005859</text>
+<text x='27.45' y='187.59' style='font-size: 8.00px; font-family: "Arial";' textLength='169.95px' lengthAdjust='spacingAndGlyphs'>45.076 [22.184, 53.125]; P=0.01562; q=0.03125</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='16.94,202.36 248.14,202.36 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='38.71,205.19 38.71,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='109.36,205.19 109.36,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='180.01,205.19 180.01,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='38.71' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='109.36' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='180.01' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='132.54' y='223.33' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='164.94px' lengthAdjust='spacingAndGlyphs'>Median paired difference (percentage points)</text>
+<text x='16.94' y='65.63' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='128.39px' lengthAdjust='spacingAndGlyphs'>Discovery: SQLE detection</text>
+<text x='2.04' y='54.75' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>a</text>
+</g>
+<defs>
+  <clipPath id='cpMjU1LjEyfDUxMC4yNHw0NC41MXwyMjkuOTk='>
+    <rect x='255.12' y='44.51' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHw0NC41MXwyMjkuOTk=)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHw0NC41MXwyMjkuOTk=)'>
+<rect x='255.12' y='44.51' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMjcyLjA1fDUwMy4yNnw3MS41M3wyMDIuMzY='>
+    <rect x='272.05' y='71.53' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjcyLjA1fDUwMy4yNnw3MS41M3wyMDIuMzY=)'>
+<rect x='272.05' y='71.53' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='316.03' y1='202.36' x2='316.03' y2='71.53' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='308.37' y1='92.19' x2='362.55' y2='92.19' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='340.98' y1='133.50' x2='368.83' y2='133.50' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='293.82' y1='174.82' x2='481.49' y2='174.82' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<circle cx='347.64' cy='92.19' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='358.06' cy='133.50' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='362.55' cy='174.82' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<text x='282.56' y='84.10' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='282.56' y='125.42' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=8</text>
+<text x='282.56' y='166.73' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=5</text>
+<text x='282.56' y='104.96' style='font-size: 8.00px; font-family: "Arial";' textLength='168.17px' lengthAdjust='spacingAndGlyphs'>12.338 [-2.991, 18.157]; P=0.04883; q=0.07324</text>
+<text x='282.56' y='146.28' style='font-size: 8.00px; font-family: "Arial";' textLength='164.92px' lengthAdjust='spacingAndGlyphs'>16.408 [9.740, 20.611]; P=0.02344; q=0.04219</text>
+<text x='282.56' y='187.59' style='font-size: 8.00px; font-family: "Arial";' textLength='154.86px' lengthAdjust='spacingAndGlyphs'>18.157 [-8.669, 64.589]; P=0.125; q=0.1386</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='272.05,202.36 503.26,202.36 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='316.03,205.19 316.03,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='380.08,205.19 380.08,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='444.12,205.19 444.12,202.36 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='316.03' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='380.08' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>25</text>
+<text x='444.12' y='213.43' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='387.66' y='223.33' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='164.94px' lengthAdjust='spacingAndGlyphs'>Median paired difference (percentage points)</text>
+<text x='272.05' y='65.63' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='140.05px' lengthAdjust='spacingAndGlyphs'>New-derived: SQLE detection</text>
+<text x='257.16' y='54.75' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='7.94px' lengthAdjust='spacingAndGlyphs'>b</text>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHwyNTUuMTJ8MjI5Ljk5fDQxNS40Nw=='>
+    <rect x='0.00' y='229.99' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8MjI5Ljk5fDQxNS40Nw==)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8MjI5Ljk5fDQxNS40Nw==)'>
+<rect x='0.00' y='229.99' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMTYuOTR8MjQ4LjE0fDI1Ny4wMXwzODcuODQ='>
+    <rect x='16.94' y='257.01' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTYuOTR8MjQ4LjE0fDI1Ny4wMXwzODcuODQ=)'>
+<rect x='16.94' y='257.01' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='38.71' y1='387.84' x2='38.71' y2='257.01' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='95.17' y1='277.67' x2='169.38' y2='277.67' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='91.19' y1='318.98' x2='193.74' y2='318.98' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='95.17' y1='360.29' x2='226.37' y2='360.29' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<circle cx='157.38' cy='277.67' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='141.14' cy='318.98' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='161.10' cy='360.29' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<text x='27.45' y='269.58' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='27.45' y='310.89' style='font-size: 8.20px; font-family: "Arial";' textLength='66.17px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=10</text>
+<text x='27.45' y='352.21' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=7</text>
+<text x='27.45' y='290.44' style='font-size: 8.00px; font-family: "Arial";' textLength='163.73px' lengthAdjust='spacingAndGlyphs'>0.961 [0.457, 1.058]; P=9.77e-04; q=0.005859</text>
+<text x='27.45' y='331.75' style='font-size: 8.00px; font-family: "Arial";' textLength='165.52px' lengthAdjust='spacingAndGlyphs'>0.829 [0.425, 1.255]; P=0.001953; q=0.005859</text>
+<text x='27.45' y='373.07' style='font-size: 8.00px; font-family: "Arial";' textLength='156.64px' lengthAdjust='spacingAndGlyphs'>0.991 [0.457, 1.520]; P=0.01562; q=0.03125</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='16.94,387.84 248.14,387.84 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='38.71,390.67 38.71,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='100.46,390.67 100.46,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='162.21,390.67 162.21,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='223.96,390.67 223.96,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='38.71' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='100.46' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='162.21' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='223.96' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>1.5</text>
+<text x='132.54' y='408.81' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='134.72px' lengthAdjust='spacingAndGlyphs'>Median difference, log2(TPM/10 + 1)</text>
+<text x='16.94' y='251.10' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='165.09px' lengthAdjust='spacingAndGlyphs'>Discovery: Mean SQLE expression</text>
+<text x='2.04' y='240.23' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>c</text>
+</g>
+<defs>
+  <clipPath id='cpMjU1LjEyfDUxMC4yNHwyMjkuOTl8NDE1LjQ3'>
+    <rect x='255.12' y='229.99' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHwyMjkuOTl8NDE1LjQ3)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHwyMjkuOTl8NDE1LjQ3)'>
+<rect x='255.12' y='229.99' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMjcyLjA1fDUwMy4yNnwyNTcuMDF8Mzg3Ljg0'>
+    <rect x='272.05' y='257.01' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjcyLjA1fDUwMy4yNnwyNTcuMDF8Mzg3Ljg0)'>
+<rect x='272.05' y='257.01' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='324.78' y1='387.84' x2='324.78' y2='257.01' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='321.53' y1='277.67' x2='360.69' y2='277.67' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='343.55' y1='318.98' x2='372.79' y2='318.98' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='293.82' y1='360.29' x2='481.49' y2='360.29' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<circle cx='350.22' cy='277.67' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='358.55' cy='318.98' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='360.69' cy='360.29' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<text x='282.56' y='269.58' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='282.56' y='310.89' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=8</text>
+<text x='282.56' y='352.21' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=5</text>
+<text x='282.56' y='290.44' style='font-size: 8.00px; font-family: "Arial";' textLength='150.42px' lengthAdjust='spacingAndGlyphs'>0.478 [-0.061, 0.674]; P=0.1309; q=0.1386</text>
+<text x='282.56' y='331.75' style='font-size: 8.00px; font-family: "Arial";' textLength='156.64px' lengthAdjust='spacingAndGlyphs'>0.634 [0.352, 0.902]; P=0.03906; q=0.06392</text>
+<text x='282.56' y='373.07' style='font-size: 8.00px; font-family: "Arial";' textLength='145.98px' lengthAdjust='spacingAndGlyphs'>0.674 [-0.581, 2.943]; P=0.125; q=0.1386</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='272.05,387.84 503.26,387.84 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='324.78,390.67 324.78,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='378.03,390.67 378.03,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='431.29,390.67 431.29,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='484.54,390.67 484.54,387.84 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='324.78' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='378.03' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='431.29' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='484.54' y='398.91' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='387.66' y='408.81' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='114.64px' lengthAdjust='spacingAndGlyphs'>Median difference, log1p(CPM)</text>
+<text x='272.05' y='251.10' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='176.75px' lengthAdjust='spacingAndGlyphs'>New-derived: Mean SQLE expression</text>
+<text x='257.16' y='240.23' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='7.94px' lengthAdjust='spacingAndGlyphs'>d</text>
+</g>
+<defs>
+  <clipPath id='cpMC4wMHwyNTUuMTJ8NDE1LjQ3fDYwMC45NA=='>
+    <rect x='0.00' y='415.47' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8NDE1LjQ3fDYwMC45NA==)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8NDE1LjQ3fDYwMC45NA==)'>
+<rect x='0.00' y='415.47' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMTYuOTR8MjQ4LjE0fDQ0Mi40OXw1NzMuMzE='>
+    <rect x='16.94' y='442.49' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTYuOTR8MjQ4LjE0fDQ0Mi40OXw1NzMuMzE=)'>
+<rect x='16.94' y='442.49' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='38.71' y1='573.31' x2='38.71' y2='442.49' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='134.33' y1='463.14' x2='226.37' y2='463.14' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='114.55' y1='504.46' x2='226.37' y2='504.46' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<line x1='143.18' y1='545.77' x2='226.37' y2='545.77' style='stroke-width: 1.07; stroke: #C45A49; stroke-linecap: butt;' />
+<circle cx='189.53' cy='463.14' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='190.49' cy='504.46' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<circle cx='191.45' cy='545.77' r='2.10' style='stroke-width: 0.58; stroke: #C45A49; fill: #C45A49;' />
+<text x='27.45' y='455.06' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='27.45' y='496.37' style='font-size: 8.20px; font-family: "Arial";' textLength='66.17px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=10</text>
+<text x='27.45' y='537.68' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=7</text>
+<text x='27.45' y='475.92' style='font-size: 8.00px; font-family: "Arial";' textLength='163.73px' lengthAdjust='spacingAndGlyphs'>0.759 [0.481, 0.945]; P=9.77e-04; q=0.005859</text>
+<text x='27.45' y='517.23' style='font-size: 8.00px; font-family: "Arial";' textLength='165.52px' lengthAdjust='spacingAndGlyphs'>0.764 [0.382, 0.945]; P=0.001953; q=0.005859</text>
+<text x='27.45' y='558.54' style='font-size: 8.00px; font-family: "Arial";' textLength='156.64px' lengthAdjust='spacingAndGlyphs'>0.769 [0.526, 0.945]; P=0.01562; q=0.03125</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='16.94,573.31 248.14,573.31 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='38.71,576.15 38.71,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='88.37,576.15 88.37,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='138.03,576.15 138.03,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='187.70,576.15 187.70,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='237.36,576.15 237.36,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='38.71' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='17.50px' lengthAdjust='spacingAndGlyphs'>0.00</text>
+<text x='88.37' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='17.50px' lengthAdjust='spacingAndGlyphs'>0.25</text>
+<text x='138.03' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='17.50px' lengthAdjust='spacingAndGlyphs'>0.50</text>
+<text x='187.70' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='17.50px' lengthAdjust='spacingAndGlyphs'>0.75</text>
+<text x='237.36' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='17.50px' lengthAdjust='spacingAndGlyphs'>1.00</text>
+<text x='132.54' y='594.28' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='134.72px' lengthAdjust='spacingAndGlyphs'>Median difference, log2(TPM/10 + 1)</text>
+<text x='16.94' y='436.58' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='191.20px' lengthAdjust='spacingAndGlyphs'>Discovery: 15-gene cholesterol program</text>
+<text x='2.04' y='425.71' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>e</text>
+</g>
+<defs>
+  <clipPath id='cpMjU1LjEyfDUxMC4yNHw0MTUuNDd8NjAwLjk0'>
+    <rect x='255.12' y='415.47' width='255.12' height='185.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHw0MTUuNDd8NjAwLjk0)'>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<g clip-path='url(#cpMjU1LjEyfDUxMC4yNHw0MTUuNDd8NjAwLjk0)'>
+<rect x='255.12' y='415.47' width='255.12' height='185.48' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+</g>
+<defs>
+  <clipPath id='cpMjcyLjA1fDUwMy4yNnw0NDIuNDl8NTczLjMx'>
+    <rect x='272.05' y='442.49' width='231.21' height='130.83' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjcyLjA1fDUwMy4yNnw0NDIuNDl8NTczLjMx)'>
+<rect x='272.05' y='442.49' width='231.21' height='130.83' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='313.92' y1='573.31' x2='313.92' y2='442.49' style='stroke-width: 0.64; stroke: #9BA2A7; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<line x1='293.82' y1='463.14' x2='481.38' y2='463.14' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='305.86' y1='504.46' x2='481.44' y2='504.46' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<line x1='305.86' y1='545.77' x2='481.49' y2='545.77' style='stroke-width: 1.07; stroke: #3C78A8; stroke-linecap: butt;' />
+<circle cx='332.53' cy='463.14' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='341.68' cy='504.46' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<circle cx='332.53' cy='545.77' r='2.10' style='stroke-width: 0.58; stroke: #3C78A8; fill: #3C78A8;' />
+<text x='282.56' y='455.06' style='font-size: 8.20px; font-family: "Arial";' textLength='61.02px' lengthAdjust='spacingAndGlyphs'>Min 5 cells; n=11</text>
+<text x='282.56' y='496.37' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 10 cells; n=8</text>
+<text x='282.56' y='537.68' style='font-size: 8.20px; font-family: "Arial";' textLength='61.62px' lengthAdjust='spacingAndGlyphs'>Min 20 cells; n=5</text>
+<text x='282.56' y='475.92' style='font-size: 8.00px; font-family: "Arial";' textLength='150.42px' lengthAdjust='spacingAndGlyphs'>0.066 [-0.071, 0.595]; P=0.2061; q=0.2061</text>
+<text x='282.56' y='517.23' style='font-size: 8.00px; font-family: "Arial";' textLength='150.42px' lengthAdjust='spacingAndGlyphs'>0.099 [-0.029, 0.595]; P=0.1094; q=0.1386</text>
+<text x='282.56' y='558.54' style='font-size: 8.00px; font-family: "Arial";' textLength='145.98px' lengthAdjust='spacingAndGlyphs'>0.066 [-0.029, 0.596]; P=0.125; q=0.1386</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1MTAuMjR8MC4wMHw2MDAuOTQ=)'>
+<polyline points='272.05,573.31 503.26,573.31 ' style='stroke-width: 0.53; stroke: #4B5358; stroke-linecap: square;' />
+<polyline points='313.92,576.15 313.92,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='370.18,576.15 370.18,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='426.45,576.15 426.45,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<polyline points='482.71,576.15 482.71,573.31 ' style='stroke-width: 0.53; stroke-linecap: butt;' />
+<text x='313.92' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='370.18' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.2</text>
+<text x='426.45' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.4</text>
+<text x='482.71' y='584.39' text-anchor='middle' style='font-size: 9.00px;fill: #252A2E; font-family: "Arial";' textLength='12.50px' lengthAdjust='spacingAndGlyphs'>0.6</text>
+<text x='387.66' y='594.28' text-anchor='middle' style='font-size: 8.30px; font-family: "Arial";' textLength='114.64px' lengthAdjust='spacingAndGlyphs'>Median difference, log1p(CPM)</text>
+<text x='272.05' y='436.58' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='202.86px' lengthAdjust='spacingAndGlyphs'>New-derived: 15-gene cholesterol program</text>
+<text x='257.16' y='425.71' style='font-size: 13.00px; font-weight: bold; font-family: "Arial";' textLength='4.33px' lengthAdjust='spacingAndGlyphs'>f</text>
+</g>
+</g>
+</svg>

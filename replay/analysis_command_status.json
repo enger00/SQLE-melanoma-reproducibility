@@ -1,0 +1,96 @@
+[
+  {
+    "module": "A_F_TCGA",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "phase_1_2/core_analysis.R"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:48:57.727837+00:00"
+  },
+  {
+    "module": "B_external",
+    "command": [
+      "python",
+      "phase_1_2/external_cholesterol.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:49:00.575264+00:00"
+  },
+  {
+    "module": "C_partial",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "phase_1_2/partial_only.R"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:49:03.074711+00:00"
+  },
+  {
+    "module": "E_single_cell",
+    "command": [
+      "python",
+      "phase_1_2/sc_analysis.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:49:08.248563+00:00"
+  },
+  {
+    "module": "D_prepare_external",
+    "command": [
+      "python",
+      "phase_1_2/prepare_external.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:50:06.382360+00:00"
+  },
+  {
+    "module": "D_prepare_hugo",
+    "command": [
+      "python",
+      "phase_1_2/prepare_hugo.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:50:14.520277+00:00"
+  },
+  {
+    "module": "F_response",
+    "command": [
+      "python",
+      "phase_1_2/response_only.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:50:18.126137+00:00"
+  },
+  {
+    "module": "D_external_GSEA",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "phase_1_2/immune_gsea.R"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:50:19.706411+00:00"
+  },
+  {
+    "module": "D_prepare_TCGA",
+    "command": [
+      "python",
+      "phase_2/prepare_tcga_local.py"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:51:24.152254+00:00"
+  },
+  {
+    "module": "C_D_TCGA_GSEA",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "phase_2/tcga_full_analysis.R"
+    ],
+    "returncode": 0,
+    "started_UTC": "2026-12-03T06:51:28.834505+00:00"
+  }
+]

@@ -23,7 +23,7 @@ num<-function(d){for(k in intersect(c('n','effect','low','high','P','q','min_cel
 fP<-function(x)ifelse(is.na(x),'NR',ifelse(x<.001,formatC(x,format='e',digits=2),formatC(x,format='fg',digits=4)))
 fN<-function(x)ifelse(is.na(x),'NR',formatC(x,format='f',digits=0))
 fE<-function(x)ifelse(is.na(x),'NR',sprintf('%.3f',x))
-tag<-function(p,letter)ggdraw(p)+draw_label(letter,x=.008,y=.995,hjust=0,vjust=1,fontfamily='Arial',fontface='bold',size=13)
+tag<-function(p,letter)ggdraw(p)+draw_label(tolower(letter),x=.008,y=.995,hjust=0,vjust=1,fontfamily='Arial',fontface='bold',size=13)
 headed<-function(object,title,subtitle=NULL,header=if(is.null(subtitle)).055 else .08){
  h<-ggdraw()+draw_label(title,x=.045,y=if(is.null(subtitle)).5 else .74,hjust=0,vjust=.5,fontfamily='Arial',fontface='bold',size=10.5)
  if(!is.null(subtitle))h<-h+draw_label(subtitle,x=.045,y=.24,hjust=0,fontfamily='Arial',size=8.2,color='#505A61')
@@ -196,7 +196,7 @@ for(metric in names(metric_titles))for(co in c('GSE72056','GSE115978_New')){
  record('Supplementary_S5',LETTERS[i],z,'S5_compartments.csv','Frozen paired Wilcoxon / bootstrap; detection display x100 only')
  panel_pdf(pan5[[LETTERS[i]]],'SupplementaryS5',LETTERS[i],90,62)
 }
-figS5a<-headed(plot_grid(plotlist=Map(tag,pan5,names(pan5)),ncol=2),'Single-cell compartment comparison sensitivities','A-F: every 5/10/20-cell threshold. Native expression/score scales remain dataset-specific.')
+figS5a<-headed(plot_grid(plotlist=Map(tag,pan5,names(pan5)),ncol=2),'Single-cell compartment comparison sensitivities','a-f: every 5/10/20-cell threshold. Native expression/score scales remain dataset-specific.')
 export(figS5a,file.path(OUT,'Supplementary_Figures/Supplementary_FigureS5_sheet1'),180,212)
 # S5 sheet2: name flags, malignant means and all frozen paired observations.
 pan52<-list()
@@ -231,7 +231,7 @@ pairedplot<-function(metric){
 k<-pairedplot('positive');l<-pairedplot('chol15');pan52$K<-k$p;pan52$L<-l$p
 record('Supplementary_S5','K',k$source,'sources/S5d_frozen_paired_observations.csv','All18 frozen compartment pairs; no cell-level inference')
 record('Supplementary_S5','L',l$source,'sources/S5d_frozen_paired_observations.csv','All18 frozen score pairs; separate dataset axes; New negative retained')
-figS5b<-headed(plot_grid(plotlist=Map(tag,pan52,names(pan52)),ncol=2),'Single-cell sensitivity checks and paired observations','G-L: name flags are not donor verification; the tumor/sample is the unit of inference.')
+figS5b<-headed(plot_grid(plotlist=Map(tag,pan52,names(pan52)),ncol=2),'Single-cell sensitivity checks and paired observations','g-l: name flags are not donor verification; the tumor/sample is the unit of inference.')
 export(figS5b,file.path(OUT,'Supplementary_Figures/Supplementary_FigureS5_sheet2'),180,220)
 for(letter in names(pan52))panel_pdf(pan52[[letter]],'SupplementaryS5',letter,90,65)
 # A single two-page true-vector PDF is provided in addition to per-sheet four formats.

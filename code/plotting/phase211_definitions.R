@@ -195,7 +195,7 @@ paired<-function(panel){
 }
 p3F<-paired('F');p3G<-paired('G')
 # Physical-layout assembly avoids inherited gtable alignment shrinking UMAP panels.
-tagged<-function(p,label){ggdraw(p)+draw_plot_label(label,x=.006,y=.98,hjust=0,vjust=1,size=12.5,fontface='bold',family='Arial')}
+tagged<-function(p,label){ggdraw(p)+draw_plot_label(tolower(label),x=.006,y=.98,hjust=0,vjust=1,size=12.5,fontface='bold',family='Arial')}
 page<-function(height,title,title_size=11.5){ggdraw()+theme(plot.background=element_rect(fill='white',color=NA))+draw_label(title,x=2/180,y=1-1.5/height,hjust=0,vjust=1,fontfamily='Arial',fontface='bold',size=title_size)}
 put<-function(canvas,p,label,x,top,width,height,total){canvas+draw_plot(if(is.null(label))p else tagged(p,label),x=x/180,y=1-(top+height)/total,width=width/180,height=height/total)}
 fig2<-page(225,'Context-dependent associations between SQLE and the immune microenvironment')
